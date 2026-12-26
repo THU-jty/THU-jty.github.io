@@ -37,27 +37,62 @@ Email: jty1313 at 126.com<br /><br />
 <p>
 My name is Tianyang Jiang (姜天洋). 
 I received my Ph.D. in Computer Science from Tsinghua University in 2023. Before that, I received my B.Eng. in Software Engineering from Beijing Institute of Technology in 2018.
-Now I work in OS Kernel Lab, Huawei as a member of <a href="https://career.huawei.com/reccampportal/portal5/topminds.html" target=&ldquo;blank&rdquo;>Top Minds</a> and study storage/filesystems on HarmonyOS.
+I now work at Huawei's OS Kernel Lab as a member of the <a href="https://career.huawei.com/reccampportal/portal5/topminds.html" target=&ldquo;blank&rdquo;>Top Minds</a> program.
+I have led the development of a kernel filesystem, an on-device large language model (LLM) inference engine, and an intelligent file management application for HarmonyOS.
 </p>
-<p>My research interests span distributed systems and storage systems.
+<p>My research focuses on storage systems and LLM inference systems.
+I improve LLM inference efficiency through hardware&ndash;software co-design and user&ndash;kernel space coordination.
+I also design robust, high-performance storage systems that track data provenance across LLM training, inference, and tool calls by AI agents.
 </p>
-<h1>Research</h1>
-<p>Cloud tenants demand more on the quality of service nowadays in cloud storage systems.
-My goal is to achieve the service-level agreement in each tier of cloud storage hierarchy, including consistent latency/bandwidth and low abort rate.
-So my works lie in distributed systems, in-memory systems, storage systems.
-</p>
-<p>I am also interested in mobile filesystems like F2FS.
-</p>
-
-<p>Here are some of my projects:
-</p>
-<ul>
-<li>Achieving consistent low latency in all-flash arrays: <a href="https://www.usenix.org/conference/fast21/presentation/jiang" target=&ldquo;blank&rdquo;>FusionRAID (FAST'21)</a></li>
-<li>Alleviating aborts for in-memory distributed transactions: <a href="https://www.usenix.org/conference/fast22/presentation/jiang" target=&ldquo;blank&rdquo;>Aurogon (FAST'22)</a></li>
-<li>Building efficient redundant array of ZNS SSDs with ZRWA: <a href="https://ieeexplore.ieee.org/document/10946715" target=&ldquo;blank&rdquo;>Zebra (HPCA'25)</a></li>
-</ul>
+<p>My research spans three areas.</p>
+<ol>
+<li><b>Pre-LLM-era storage systems:</b>
+high-performance, fault-tolerant storage systems based on black-box and white-box SSDs
+(<a href="https://dl.acm.org/doi/epdf/10.1145/3779212.3790191" target=&ldquo;blank&rdquo;>Nemo</a> [ASPLOS'26],
+<a href="https://ieeexplore.ieee.org/document/10946715" target=&ldquo;blank&rdquo;>Zebra</a> [HPCA'25],
+<a href="https://www.usenix.org/conference/fast21/presentation/jiang" target=&ldquo;blank&rdquo;>FusionRAID</a> [FAST'21]),
+distributed in-memory systems with transactional semantics
+(<a href="https://www.usenix.org/conference/fast22/presentation/jiang" target=&ldquo;blank&rdquo;>Aurogon</a> [FAST'22]).</li>
+<li><b>LLM-era storage systems:</b>
+rollbackable filesystems for AI agents (AgentNS [FAST'27]).</li>
+<li><b>On-device LLM inference engines:</b>
+training and inference techniques for mixture-of-experts (MoE) models on edge devices
+(<a href="https://arxiv.org/abs/2605.27081" target=&ldquo;blank&rdquo;>ReMoE</a> [ICML'26],
+<a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844455" target=&ldquo;blank&rdquo;>CFMoE</a> [MobiCom'26]),
+model inference with processing-in-memory (PIM) architectures (PIMzone).</li>
+</ol>
 <h1>Publications</h1>
 <h2>Conference Papers</h2>
+
+<ul>
+<li>
+<p>Causality-Aware Rollbackable File Namespace for Uncertain Agents<br />
+Yubo Liu, Mingrui Liu, Tao Hou, Yifan Qiao, Erkun Yang, Jitang Lei, Kefeng Wang, <b>Tianyang Jiang</b>, Tianxiang Shen, Hanjun Guo, Ning Jia, and Yuxin Ren<br />
+USENIX Conference on File and Storage Technologies <b>(FAST'27)</b>, 2027<br />
+[<a>PDF</a>]
+</p>
+</li>
+</ul>
+
+<ul>
+<li>
+<p>CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices<br />
+Haoyu Zhang, Hongyi Wang, Jianwei Zheng, Yu Li, <b>Tianyang Jiang</b>, Zhenhua Li, and Ning Jia<br />
+ACM Annual International Conference on Mobile Computing and Networking <b>(MobiCom'26)</b>, 2026<br />
+[<a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844455" target=&ldquo;blank&rdquo;>PDF</a>]
+</p>
+</li>
+</ul>
+
+<ul>
+<li>
+<p>ReMoE: Boosting Expert Reuse through Router Fine-Tuning in Memory-Constrained MoE LLM Inference<br />
+Xiongwei Zhu, Xiaojian Liao, <b>Tianyang Jiang</b>, Yusen Zhang, Liang Wang, and Limin Xiao<br />
+International Conference on Machine Learning <b>(ICML'26)</b>, 2026<br />
+[<a href="https://arxiv.org/abs/2605.27081" target=&ldquo;blank&rdquo;>PDF</a>]
+</p>
+</li>
+</ul>
 
 <ul>
 <li>
